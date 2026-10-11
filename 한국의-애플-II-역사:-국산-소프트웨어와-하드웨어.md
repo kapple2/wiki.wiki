@@ -43,3 +43,6 @@
 * 샘카드 제작 (집지기사) - https://archive.org/details/apple2_sam_card_korean
 * 애플2 공작 - https://archive.org/details/apple2_hardware_interface_korean
 
+
+# 하드웨어
+(준비중)
