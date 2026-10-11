@@ -13,7 +13,8 @@
   * 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
   * 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4
   * 소개 - https://m.blog.naver.com/eeuu1133/222231294610
-
+* 혹성대탈출 - (자료부족)
+* 미스애플 - (자료부족)
 
 ## 도서
 
