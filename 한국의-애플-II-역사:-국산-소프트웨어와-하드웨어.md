@@ -6,6 +6,8 @@
 
 ## 소프트웨어
 
+### 게임
+
 * 우주전사 둘리 - https://archive.org/details/dooli
   * 모든 파일 보기 - https://archive.org/download/dooli
   * 실행 비디오 - https://www.youtube.com/watch?v=U7de6zUGlME
@@ -15,6 +17,17 @@
   * 소개 - https://m.blog.naver.com/eeuu1133/222231294610
 * 혹성대탈출 - (자료부족)
 * 미스애플 - (자료부족)
+
+### 워드프로세서
+(자료준비중)
+* 한글III
+* 중앙한글
+* 우리글
+* 스마트워드 (스마텀카드용)
+* 작은별
+* 나랏말씀
+* 독립신문
+
 
 ## 도서
 
