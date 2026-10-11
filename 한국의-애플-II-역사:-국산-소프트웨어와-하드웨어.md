@@ -6,9 +6,12 @@
 
 ## 소프트웨어
 
-* 우주전사 둘리 - https://archive.org/details/dooli, 모든 파일 보기 - https://archive.org/download/dooli
-* 신검의 전설 - https://archive.org/details/20260910_20260910_1258, 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
-  * 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4 , https://m.blog.naver.com/eeuu1133/222231294610
+* 우주전사 둘리 - https://archive.org/details/dooli
+  * 모든 파일 보기 - https://archive.org/download/dooli
+* 신검의 전설 - https://archive.org/details/20260910_20260910_1258
+  * 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
+  * 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4
+  * 소개 - https://m.blog.naver.com/eeuu1133/222231294610
 
 
 ## 도서
