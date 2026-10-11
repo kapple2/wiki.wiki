@@ -3,3 +3,35 @@
 
 이 자료는 애플 II(Apple II) 환경에서 대한민국이 독자적으로 제작한 제품과 소프트웨어 역사를 조명합니다. 한국산 게임을 비롯한 각종 응용 소프트웨어, 우리말 출력을 가능하게 했던 한글화 프로그램, 그리고 당시 개발된 다양한 국산 하드웨어를 함께 소개합니다.
 
+
+## 소프트웨어
+
+* 우주전사 둘리 - https://archive.org/details/dooli, 모든 파일 보기 - https://archive.org/download/dooli
+* 신검의 전설 - https://archive.org/details/20260910_20260910_1258, 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
+  * 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4 , https://m.blog.naver.com/eeuu1133/222231294610
+
+
+## 도서
+
+* APPLE 어셈블리 - https://archive.org/details/20260910_20260910_1327
+* 애플2 기계어 프로그래밍 기본 메뉴얼 - https://archive.org/details/apple-ii_202609
+* 애플2 도스 응용 - https://archive.org/details/apple-ii-dos
+* 애플 PEEK,POKE 응용 - https://archive.org/details/apple2-peek-poke-korean
+  * 다른 링크/파일 - https://archive.org/details/apple-peek-poke_korean
+* 애플2 베이직 프로그래밍 500제 - https://archive.org/details/2-500
+* 애플2 베이직 프로그래밍 - https://archive.org/details/apple2_basic_programming_korean/
+* 컴퓨터 학습 85년 1월호 별책 부록, 베이직 프로그램 총집 - https://archive.org/details/1985-01
+* 응용전산통계분석 - https://archive.org/details/apple2_korean_Applied_Computational_Statistical_Analysis
+* 재미있는 베이직 컴퓨터 게임 2, https://archive.org/details/basic-computer-games-2/%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%8A%94%20Basic%20Computer%20Games%202-001_046/
+
+
+### 도서: 게임
+* 애플 게임 모음집 - https://archive.org/details/apple-game
+* 러브리 메뉴얼 - https://archive.org/details/20260805_20260805_0519
+* 오우거 (잡지기사) - https://archive.org/details/ogre_korean
+
+### 도서: 하드웨어
+* 애플 컴퓨터용 다기능 인터페이스 카드 제작 (잡지기사) - https://archive.org/details/apple2_multi_interface_switch_korean
+* 샘카드 제작 (집지기사) - https://archive.org/details/apple2_sam_card_korean
+* 애플2 공작 - https://archive.org/details/apple2_hardware_interface_korean
+
