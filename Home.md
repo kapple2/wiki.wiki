@@ -1,4 +1,4 @@
-## 캐플2의 메인페이지 
+## 캐플2 메인페이지 
 https://kapple2.github.io
 
 <br>
