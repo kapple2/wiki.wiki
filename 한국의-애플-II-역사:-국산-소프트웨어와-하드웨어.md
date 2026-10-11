@@ -32,6 +32,11 @@
 * 애플 게임 모음집 - https://archive.org/details/apple-game
 * 러브리 메뉴얼 - https://archive.org/details/20260805_20260805_0519
 * 오우거 (잡지기사) - https://archive.org/details/ogre_korean
+* 카멘센디에고를 찾아라 (한국어 설명서) - https://archive.org/details/where-in-the-world-is-carmen-sandiego-kor-manual 
+* 뉴로맨서
+  * 뉴로망서 (집지기사) - https://archive.org/details/neuromancer-1
+  * 뉴로맨서 힌트 - https://archive.org/details/neuromancer-1989-interplay-walkthrough-korean
+* 울티마 1~5 설명서 - https://archive.org/details/20260918_20260918_0723/%EC%9A%B8%ED%8B%B0%EB%A7%881
 
 ### 도서: 하드웨어
 * 애플 컴퓨터용 다기능 인터페이스 카드 제작 (잡지기사) - https://archive.org/details/apple2_multi_interface_switch_korean
