@@ -9,17 +9,23 @@
 ### 게임
 
 * 우주전사 둘리 - https://archive.org/details/dooli
-  * 모든 파일 보기 - https://archive.org/download/dooli
-  * 실행 비디오 - https://www.youtube.com/watch?v=U7de6zUGlME
+  - 모든 파일 보기 - https://archive.org/download/dooli
+  - 실행 비디오 - https://www.youtube.com/watch?v=U7de6zUGlME
 * 신검의 전설 - https://archive.org/details/20260910_20260910_1258
-  * 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
-  * 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4
-  * 소개 - https://m.blog.naver.com/eeuu1133/222231294610
+  - 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
+  - 소개 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4
+  - 소개 - https://m.blog.naver.com/eeuu1133/222231294610
 * 혹성대탈출 - (자료부족)
 * 미스애플 - (자료부족)
 
-### 워드프로세서
-(자료준비중)
+### 한글 입력기 (자료준비중)
+* call3327
+* 멋한글 (call3327 개선 버전)
+* 홍익전자 한글
+* 유홍렬 한글
+
+
+### 워드프로세서 (자료준비중)
 * 한글III
 * 중앙한글
 * 우리글
