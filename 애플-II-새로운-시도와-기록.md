@@ -10,7 +10,7 @@
 
 ## 게임
 
-- 이상한 나라의 앨리스 - [한글판 소프트웨어](https://github.com/kapple2/koreanization/tree/main/alice_in_wonderland), [공략집](https://dn711104.ca.archive.org/0/items/alice-in-wonderland_202610/alice%20in%20wonderland.txt)
+- 이상한 나라의 앨리스 - [한글판 소프트웨어](https://github.com/kapple2/koreanization/tree/main/alice_in_wonderland), [공략집](https://dn711104.ca.archive.org/0/items/alice-in-wonderland_202610/alice%20in%20wonderland.txt), [공략집-깃헙](https://raw.githubusercontent.com/kapple2/koreanization/refs/heads/main/alice_in_wonderland/alice%20in%20wonderland.txt)
 - [2400AD 한글판](https://archive.org/details/2400-ad-ko), [공략집 한글화](https://archive.org/details/2400ad-tip-korean) -> [All files](https://archive.org/download/2400ad-tip-korean) 여기서 .txt파일을 보세요.
 
 
