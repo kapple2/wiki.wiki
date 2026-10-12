@@ -15,7 +15,7 @@
   - 모든 파일 보기 - https://archive.org/download/20260910_20260910_1258
   - 소개1 - https://namu.wiki/w/%EC%8B%A0%EA%B2%80%EC%9D%98%20%EC%A0%84%EC%84%A4
   - 소개2 - https://m.blog.naver.com/eeuu1133/222231294610
-* 혹성대탈출 - 
+* 혹성대탈출 - https://archive.org/details/5_20261012_20261012
   - 소개1 - https://xcoolcat7.tistory.com/91959
   - 소개2 - https://blog.naver.com/jhtsss/90152423001
 
