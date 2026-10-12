@@ -30,7 +30,8 @@
 * 중앙한글
 * 우리글
 * 스마트워드 (스마텀카드용)
-* 작은별
+* 작은별 (애플2e 이상) - https://archive.org/details/20261012_20261012_0246
+  * 작은별 다른 폰트들 사용 - https://archive.org/details/littlestar_variations
 * 나랏말씀
 * 독립신문
 
