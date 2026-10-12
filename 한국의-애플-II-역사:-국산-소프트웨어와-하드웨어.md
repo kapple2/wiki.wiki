@@ -60,6 +60,7 @@
 * 울티마 1~5 설명서 - https://archive.org/details/20260918_20260918_0723/%EC%9A%B8%ED%8B%B0%EB%A7%881
 
 ### 도서: 하드웨어
+* 애플2 회로 해설 - https://archive.org/details/appleii_202610
 * 애플 컴퓨터용 다기능 인터페이스 카드 제작 (잡지기사) - https://archive.org/details/apple2_multi_interface_switch_korean
 * 샘카드 제작 (집지기사) - https://archive.org/details/apple2_sam_card_korean
 * 애플2 공작 - https://archive.org/details/apple2_hardware_interface_korean
