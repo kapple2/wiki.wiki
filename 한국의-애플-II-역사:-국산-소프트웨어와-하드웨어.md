@@ -28,7 +28,7 @@
 ### 워드프로세서 (자료준비중)
 * 한글III
 * 중앙한글
-* 우리글
+* 아프로만 우리글 - https://archive.org/details/Woori
 * 스마트워드 (스마텀카드용)
 * 작은별 (애플2e 이상) - https://archive.org/details/20261012_20261012_0246
   * 작은별 다른 폰트들 사용 - https://archive.org/details/littlestar_variations
