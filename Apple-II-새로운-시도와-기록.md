@@ -10,7 +10,7 @@
 
 ## 게임
 
-* 이상한 나라의 앨리스 - (한글판 소프트웨어)[https://github.com/kapple2/koreanization/tree/main/alice_in_wonderland], (공략집)[https://archive.org/details/alice-in-wonderland_202610]
+- 이상한 나라의 앨리스 - [한글판 소프트웨어](https://github.com/kapple2/koreanization/tree/main/alice_in_wonderland), [공략집](https://archive.org/details/alice-in-wonderland_202610)
 
 
 # 하드웨어
