@@ -1,4 +1,7 @@
 ## 캐플2 메인페이지 
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/27f5bb8c-6873-4dc0-915d-e4d838a45b06" />
+
 https://kapple2.github.io 
 
 캐플2 공식 메인 페이지를 통해 프로젝트의 깃허브 코드 저장소, 아카이브, 그리고 공식 유튜브 채널을 방문하실 수 있습니다.
