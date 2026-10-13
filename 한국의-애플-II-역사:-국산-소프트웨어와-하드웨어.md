@@ -35,6 +35,7 @@
 * 스마트워드 (스마텀카드용)
 * 작은별 (애플2e 이상) - https://archive.org/details/20261012_20261012_0246
   * 작은별 다른 폰트들 사용 - https://archive.org/details/littlestar_variations
+* Corean Wordprocessor - DSK 이미지 없음.
 * 나랏말씀 - (자료없음)
 * 독립신문 - (자료없음)
 
